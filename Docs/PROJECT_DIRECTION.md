@@ -1,6 +1,6 @@
 # Ultrabots Project Direction
 
-This document supersedes the factory-oriented export that initialized the repository.
+This document is the active design brief for the Ultrabots prototype.
 
 ## Design statement
 
@@ -26,13 +26,13 @@ The chassis names above are working names created for this project and should re
 
 ## Robot visual direction
 
-The original manual is used as a functional silhouette reference, not as a source of production art or traced geometry. The current modular prototypes translate the three recognizable role ideas into newly authored forms:
+The original manual is used as a functional silhouette reference, not as a source of final art or traced geometry. The current modular prototypes translate the three recognizable role ideas into newly authored forms:
 
 - **Bastion** is an upright armored biped with a compact cockpit, broad shoulders, forearm hardware, and planted feet.
 - **Conduit** is a low six-legged engineering platform with forward weapon pods and a raised segmented relay/launcher tail.
 - **Wisp** is a compact birdlike recon walker with a rounded drive housing, minimal upper body, long reverse-jointed legs, and wide feet.
 
-Final production models should preserve this role readability while using original proportions, panel layouts, materials, joints, cockpits, weapons, animation, and surface detail. The modern visual target is rugged field robotics with readable mechanisms and restrained emissive power accents.
+Final robot models should preserve this role readability while using original proportions, panel layouts, materials, joints, cockpits, weapons, animation, and surface detail. The modern visual target is rugged field robotics with readable mechanisms and restrained emissive power accents.
 
 ## Power as the central strategy
 
@@ -83,15 +83,10 @@ Source/Ultrabots/
   SaveSystem/
 ```
 
-Existing `Items`, `Inventory`, `Resources`, `Logistics`, and `Machines` code is optional scaffolding. Inventory may later support ammunition or repair supplies. The other systems remain outside the active roadmap unless a future design explicitly needs them.
+Generic `Items` and `Inventory` code may later support ammunition, repair supplies, mission objects, or robot loadouts. Runtime systems should stay focused on robot command, battlefield power, combat, damage, missions, and save/load behavior.
 
-## Explicitly not assumed
+## Original expression boundaries
 
-- Production Line is not a reference.
-- Factory simulation is not the core genre.
-- Car production is not part of the design.
-- Station-by-station manufacturing is not inherited from the original.
-- Conveyors, extraction, recipes, and throughput optimization are not current pillars.
 - Original robot names, fiction, characters, art, exact silhouettes or proportions, audio, maps, UI, prose, and code will not be copied.
 
 ## Next implementation milestone

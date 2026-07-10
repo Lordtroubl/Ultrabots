@@ -4,8 +4,6 @@ Ultrabots is an Unreal Engine 5.8 C++ project for a real-time robot command and 
 
 The historical reference has been identified as **Ultrabots** (NovaLogic/Electronic Arts, 1993; **Xenobots** in Europe). The reference game combined direct first-person robot control with tactical command of multiple autonomous units. Advancing across the battlefield depended on extending and protecting a relay power grid; robots outside coverage survived temporarily on batteries.
 
-This is not a factory or production-line game. Conveyors, recipes, extraction, and machine-processing classes created during the initial mistaken brief are retained only as dormant experimental scaffolding. They are not current design pillars or roadmap commitments.
-
 ## Project status
 
 This repository is a playable prototype. Public contributions are welcome for playtest feedback, bug reports, documentation improvements, focused C++ fixes, and small Blueprint-facing gameplay improvements.
@@ -61,7 +59,7 @@ Generated Unreal folders such as `Binaries`, `DerivedDataCache`, `Intermediate`,
 
 ## License
 
-No project-wide open-source license has been selected yet. Until a `LICENSE` file is added, treat the original code, content, and documentation in this repository as all rights reserved. Third-party assets retain their own license terms; see [Third-party asset provenance](Docs/ASSET_LICENSES.md).
+Project code, content, and documentation are distributed under the GPLv3 license in [LICENSE](LICENSE). Third-party assets retain their own license terms; see [Third-party asset provenance](Docs/ASSET_LICENSES.md).
 
 ## Open the project
 

@@ -10,8 +10,6 @@ This identification is high confidence. The title, robot roster, direct-control 
 
 Ultrabots was a single-player, real-time vehicle combat and tactical command hybrid. The player deployed several giant robots, could directly control one from a first-person cockpit, and could switch between active units through a tactical map. Robots not under direct control continued under issued orders.
 
-It was not a factory-management game. A base existed as a strategic objective and repair location, but conveyors, assembly stations, car production, and production-line optimization were not the defining play pattern.
-
 ## Confirmed mechanics
 
 ### Manual-verified command structure
@@ -26,7 +24,7 @@ Base output was divided between three live consumers:
 
 - The field net, whose demand increased with the number of relays and deployed robots.
 - Repair, which controlled the rate at which returned robots and damaged relays were restored.
-- Relay construction, which controlled replacement-relay production.
+- Relay preparation, which controlled replacement-relay availability.
 
 Unassigned output remained reserve capacity but did not accumulate. Minor field repair was possible inside a healthy powered net, while full restoration occurred more quickly at base.
 
