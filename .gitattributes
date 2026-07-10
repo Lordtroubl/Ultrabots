@@ -1,0 +1,13 @@
+* text=auto
+
+# Unreal assets and common source art/audio are binary.
+*.uasset binary
+*.umap binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.sbsar binary

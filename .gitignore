@@ -1,0 +1,24 @@
+# Unreal generated content
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+Packaged/
+tmp/
+Build/Windows/FileOpenOrder/
+
+# IDE and local files
+*.sln
+*.slnx
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.opensdf
+*.sdf
+
+# Keep source assets and project configuration
+!Content/
+!Config/
+!Source/

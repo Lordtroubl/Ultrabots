@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "A robot command and combat game built around a dynamic battlefield power grid.",
+  "Modules": [
+    {
+      "Name": "Ultrabots",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
