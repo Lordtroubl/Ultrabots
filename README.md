@@ -6,6 +6,12 @@ The historical reference has been identified as **Ultrabots** (NovaLogic/Electro
 
 This is not a factory or production-line game. Conveyors, recipes, extraction, and machine-processing classes created during the initial mistaken brief are retained only as dormant experimental scaffolding. They are not current design pillars or roadmap commitments.
 
+## Project status
+
+This repository is a playable prototype. Public contributions are welcome for playtest feedback, bug reports, documentation improvements, focused C++ fixes, and small Blueprint-facing gameplay improvements.
+
+Large design changes, substantial new assets, copied reference material, or third-party content should start with an issue before work begins. The active direction is documented in [Project Direction](Docs/PROJECT_DIRECTION.md).
+
 ## Current pillars
 
 - Unreal Engine 5 with modular C++ and Blueprint-facing systems.
@@ -39,6 +45,23 @@ Controls:
 - Mouse wheel: tactical-camera zoom
 
 Powered coverage is drawn as cyan rings. Outside coverage, a robot switches to its onboard battery; performance falls as the battery approaches empty. Enemy turrets defend the command core. Destroying the core wins the mission; losing all three robots ends it.
+
+## Contributing
+
+Start with [CONTRIBUTING](CONTRIBUTING.md). It covers local setup, project scope, pull request expectations, validation steps, and asset provenance rules.
+
+Useful entry points:
+
+- [Playtest guide](Docs/PLAYTEST.md) for hands-on feedback.
+- [Original Game Mechanics](Docs/ORIGINAL_GAME_MECHANICS.md) for historical functional context.
+- [Project Direction](Docs/PROJECT_DIRECTION.md) for the active design brief.
+- [Third-party asset provenance](Docs/ASSET_LICENSES.md) for included asset licenses.
+
+Generated Unreal folders such as `Binaries`, `DerivedDataCache`, `Intermediate`, `Saved`, and `Packaged` should stay out of commits.
+
+## License
+
+No project-wide open-source license has been selected yet. Until a `LICENSE` file is added, treat the original code, content, and documentation in this repository as all rights reserved. Third-party assets retain their own license terms; see [Third-party asset provenance](Docs/ASSET_LICENSES.md).
 
 ## Open the project
 

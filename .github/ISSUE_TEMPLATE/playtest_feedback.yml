@@ -1,0 +1,40 @@
+name: Playtest feedback
+description: Share feedback from playing the current prototype.
+title: "[Playtest]: "
+labels: ["playtest"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for playtesting. The guide in Docs/PLAYTEST.md has the intended first-run flow.
+  - type: input
+    id: build
+    attributes:
+      label: Build or commit
+      description: Which build, commit, or date did you test?
+    validations:
+      required: true
+  - type: textarea
+    id: path
+    attributes:
+      label: What did you do?
+      description: Summarize your route through the prototype.
+    validations:
+      required: true
+  - type: textarea
+    id: felt_good
+    attributes:
+      label: What felt good?
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What was confusing or frustrating?
+  - type: textarea
+    id: bugs
+    attributes:
+      label: Bugs or rough edges
+      description: Include reproduction steps when possible.
+  - type: textarea
+    id: balance
+    attributes:
+      label: Balance notes
+      description: Mention power coverage, batteries, relays, combat, robot roles, or pacing.

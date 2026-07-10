@@ -1,0 +1,34 @@
+name: Feature request
+description: Propose a scoped improvement that fits the current design direction.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please read Docs/PROJECT_DIRECTION.md before proposing major mechanics or new content.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Player or developer problem
+      description: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful version of the idea.
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Fit with project direction
+      description: How does this support robot command, tactical combat, or power infrastructure?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks or alternatives
+      description: Mention design risks, asset needs, technical risks, or smaller alternatives.
